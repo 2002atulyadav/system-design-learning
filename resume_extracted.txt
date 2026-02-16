@@ -1,0 +1,56 @@
+Atul Yadav
+♂phone+91-9919685683/envel⌢peatuljnv02@gmail.com/linkedinlinkedin.com/in/atulyadav2002/githubgithub.com/2002atulyadav
+Education
+Indian Institute of Technology (BHU)Varanasi, India
+Bachelor of Technology (B.Tech),CGPA: 8.8Aug 2019 – May 2023
+Professional Summary
+Technical Lead with experience designing and scalingdistributed backend systemsfor global enterprises. Expertise in
+Kafka-based event-driven architectures, Redis caching, database normalization and migration, cloud-native
+microservices, and observability. Proven ability to drive system design, improve performance, and mentor engineers.
+Technical Skills
+Backend:Java (Spring Boot, Hibernate), Python (FastAPI, Flask), REST APIs
+Distributed Systems:Kafka, Event-Driven Architecture, Concurrency Control
+Databases & Caching:Redis, PostgreSQL, MongoDB
+Cloud & DevOps:AWS, GCP, Kubernetes, Docker, GitLab CI/CD, Jenkins
+Observability:Prometheus, Grafana, Splunk
+Core:System Design, Scalability, High Availability, Data Structures & Algorithms
+Experience
+KPIT Technologies Pune, Maharashtra
+Technical Lead (Senior Software Engineer) Oct 2025 – Present
+–Architected and built aTask orchestration Enginesupporting30+ concurrent tasks, with priority scheduling,
+queueing, polling, and cancellation, integratingAI-driven automation, CI/CD agents, andhuman workflows.
+–Leddatabase normalization and large-scale database migrationacross10+ core tables, achievingzero data
+lossand improving query performance by30–40%.
+–ImplementedRedis cachingfor5+high-traffic services, reducingp99 latency by approximately 35%and lowering
+database load by40%+.
+–Designedpartition-based throttling for Kafka consumersprocessingabout 30k of events/day, stabilizing
+throughput during peak traffic.
+–Set upGrafana dashboards and DLQ alertscovering20+ critical metrics, reducing mean time to detect incidents
+by50%.
+–Owned system design decisions, mentoring4–6 engineersand collaborating with product, DevOps, and platform teams.
+Senior Software Engineer Oct 2024 – Sep 2025
+–Forward Deployed Engineer forMercedes-Benz, BMW, and Ford, converting3+ POCsinto long-term enterprise
+deployments.
+–Builthigh-performance backend servicesusing Spring Boot and FastAPI, handling10M+ API requests
+annually.
+–Designed aglobal hardware management platformsupporting1,000+ hardware devicesacrossmultiple
+regions.
+–IntegratedKafka-based asynchronous messagingacross5+ microservices, improving throughput and fault
+tolerance.
+–Optimized secure access workflows usingApache Guacamole, reducing login latency by85%and improving developer
+productivity.Software Engineer Jun 2023 – Aug 2024
+–Led development of aUnified Portalmanaging 1,000+ cloud and on-prem environments globally.
+–Contributed to8+microservices enabling secure provisioning, monitoring, and orchestration for Virual test enviroment.
+–Implementeddistributed locking and multi-region workflowsto ensure reliability under high concurrency.
+–Automated CI/CD pipelines usingGitLab CI/CD, Docker, and Kubernetes, reducing deployment time by65%.Software Engineer Intern May 2022 – Jul 2022
+–Contributed to a microservices-based SaaS platform focusing on backend performance and fault tolerance.
+–Developed REST APIs and inter-service communication to improve throughput and reduce latency.
+Awards & Achievements
+• Consistently recognized as atop performer across multiple years, receivingorganization- and company-level
+awardsfor technical excellence, delivery ownership, and high-impact contributions.
+• Competitive Programming Excellence:Codeforces Max Rating1548 (Specialist), CodeChef Max Rating1843
+(4), LeetCode Max Rating1875(Top 4.2%).
+• SecuredRank 37 out of 20,000+participants in Codeforces Round 799, demonstrating strong data-structure and
+algorithmic skills.
+• AchievedGlobal Rank 30 out of 8,000+participants in CodeChef Starters Round 11.
+• Samsung Star Scholarand achieved99.68 percentilein JEE Mains 2019 among 2M candidates.

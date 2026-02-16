@@ -1,0 +1,24 @@
+<mxfile host="app.diagrams.net" modified="2026-02-16T00:00:00.000Z" agent="Copilot" version="24.7.17">
+  <diagram id="audit" name="Audit Management HLD">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/><mxCell id="1" parent="0"/>
+        <mxCell id="src" value="Enterprise Systems" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1"><mxGeometry x="40" y="220" width="150" height="50" as="geometry"/></mxCell>
+        <mxCell id="ing" value="Ingestion Gateway" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1"><mxGeometry x="240" y="220" width="150" height="50" as="geometry"/></mxCell>
+        <mxCell id="enr" value="Validation & Enrichment" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1"><mxGeometry x="430" y="220" width="180" height="50" as="geometry"/></mxCell>
+        <mxCell id="kaf" value="Kafka" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" vertex="1" parent="1"><mxGeometry x="660" y="220" width="110" height="50" as="geometry"/></mxCell>
+        <mxCell id="log" value="Immutable Audit Log" style="shape=cylinder;whiteSpace=wrap;html=1;boundedLbl=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1"><mxGeometry x="830" y="140" width="150" height="80" as="geometry"/></mxCell>
+        <mxCell id="hot" value="Hot Query Store" style="shape=cylinder;whiteSpace=wrap;html=1;boundedLbl=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1"><mxGeometry x="830" y="260" width="150" height="80" as="geometry"/></mxCell>
+        <mxCell id="pol" value="Policy Engine" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1"><mxGeometry x="1030" y="140" width="140" height="50" as="geometry"/></mxCell>
+        <mxCell id="rep" value="Reporting API" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1"><mxGeometry x="1030" y="280" width="140" height="50" as="geometry"/></mxCell>
+        <mxCell id="s1" style="endArrow=block;html=1;" edge="1" parent="1" source="src" target="ing"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="s2" style="endArrow=block;html=1;" edge="1" parent="1" source="ing" target="enr"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="s3" style="endArrow=block;html=1;" edge="1" parent="1" source="enr" target="kaf"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="s4" style="endArrow=block;html=1;" edge="1" parent="1" source="kaf" target="log"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="s5" style="endArrow=block;html=1;" edge="1" parent="1" source="log" target="hot"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="s6" style="endArrow=block;html=1;" edge="1" parent="1" source="pol" target="log"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="s7" style="endArrow=block;html=1;" edge="1" parent="1" source="rep" target="hot"><mxGeometry relative="1" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
